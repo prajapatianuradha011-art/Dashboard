@@ -1,0 +1,5 @@
+.env
+*.db
+gmail_token.json
+__pycache__/
+.venv/
